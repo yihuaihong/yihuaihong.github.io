@@ -28,7 +28,7 @@ My research story revolves around the <span style="color:black; font-weight:bold
 
 - {: .branch .branch--cap} **Interpretability for Capability** <span class="branch-def">making models learn faster, reason better, and run more efficiently</span>
      - {: .subgroup} Training & Architecture
-          - Manifold Pretraining Engineering [[Preprint 2026](https://yihuaihong.github.io/manifolds/)]<span class="new-tag">New</span>
+          - Manifold Pretraining Engineering [[Preprint 2026](https://arxiv.org/abs/2611.38504)]<span class="new-tag">New</span>
           - LooM: Latent Looped Reasoning Model <span class="wip">In progress</span>
           - LLM Knowledge Distribution [[NeurIPS 2025](http://arxiv.org/abs/2505.17260)]
      - {: .subgroup} Post-hoc Intervention
@@ -75,7 +75,7 @@ Before my PhD career, I was very fortunate to work with <a href="https://mega002
 
 <span style="color: black; font-weight: bold;">Yihuai Hong</span>, Hanxi Ma, Chen Zhao
 
-[Website](https://yihuaihong.github.io/manifolds/) / Arxiv (coming soon) / [GitHub](https://github.com/yihuaihong/manifolds) / [Huggingface](https://huggingface.co/YihuaiHong/manifold-pretraining-engineering)
+[Website](https://yihuaihong.github.io/manifolds/) / [Arxiv](https://arxiv.org/abs/2611.38504) / [GitHub](https://github.com/yihuaihong/manifolds) / [Huggingface](https://huggingface.co/YihuaiHong/manifold-pretraining-engineering)
 
 <span class="venue">Preprint 2026</span>
 
